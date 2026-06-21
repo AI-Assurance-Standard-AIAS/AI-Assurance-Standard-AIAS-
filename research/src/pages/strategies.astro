@@ -1,0 +1,58 @@
+---
+import Layout from '../layouts/Layout.astro';
+import strategiesData from '../data/strategies.json';
+
+const strategies = strategiesData.strategies;
+---
+
+<Layout title="Estrategias">
+  <!-- Page Header -->
+  <section class="bg-gradient-to-br from-accent to-accent-dark text-white py-16 px-4">
+    <div class="container-max text-center">
+      <h1>5 Estrategias para Middle Powers</h1>
+      <p class="text-xl font-light opacity-95 mt-4">Enfoques adaptados para países en desarrollo de LatAm</p>
+    </div>
+  </section>
+
+  <!-- Strategies Grid -->
+  <section class="py-16 px-4">
+    <div class="container-max">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+        {strategies.map((strategy) => (
+          <div class="card p-8">
+            <h3 class="text-accent font-bold text-2xl mb-2">{strategy.name}</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mb-6">{strategy.shortname}</p>
+
+            <div class="space-y-4">
+              <div>
+                <p class="font-semibold text-sm text-slate-700 dark:text-slate-300">Filosofía</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400">{strategy.philosophy}</p>
+              </div>
+
+              <div>
+                <p class="font-semibold text-sm text-slate-700 dark:text-slate-300">Mecanismo</p>
+                <ul class="text-sm text-slate-600 dark:text-slate-400 list-disc list-inside">
+                  {strategy.mechanism.map((m) => <li>{m}</li>)}
+                </ul>
+              </div>
+
+              <div>
+                <p class="font-semibold text-sm text-slate-700 dark:text-slate-300">Requirements</p>
+                <p class="text-sm text-slate-600 dark:text-slate-400">{strategy.requirements}</p>
+              </div>
+
+              <div class="bg-purple-light dark:bg-purple-light/20 p-4 rounded-lg">
+                <p class="font-semibold text-sm mb-2">Applicabilidad LatAm</p>
+                <p class="text-sm text-slate-700 dark:text-slate-300">{strategy.latam_applicability}</p>
+              </div>
+
+              <a href={strategy.url} target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline text-sm inline-block mt-2">
+                Leer más →
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>
