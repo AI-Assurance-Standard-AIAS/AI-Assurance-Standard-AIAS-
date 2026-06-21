@@ -1,0 +1,169 @@
+{
+  "strategies": [
+    {
+      "id": 1,
+      "name": "ASI Prevention (Coalition Deterrence)",
+      "shortname": "Prevention",
+      "description": "Middle powers formen coalición para PREVENIR desarrollo de superinteligencia",
+      "url": "https://asi-prevention.com/",
+      "philosophy": "La única forma de prevenir ASI es coordinación multilateral vinculante entre middle powers",
+      "mechanism": [
+        "Restricciones coordinadas en hardware AI",
+        "Restricciones coordinadas en software AI",
+        "Sanciones graduales (export controls → economic isolation)",
+        "Reconocimiento de derechos de defensa contra ASI R&D peligroso"
+      ],
+      "requirements": "Coalition de mínimo 20% del PIB global + población",
+      "advantage": "No requiere buy-in de US/China - middle powers pueden establecer leverage primero",
+      "timeline_urgency": "Earlier adoption más fácil vía diplomacia; después necesita medidas extremas",
+      "latam_applicability": "MEDIA - Bolivia podría unirse a coalición, pero requiere coordinación regional",
+      "countries_pursuing": [
+        "Potencialmente múltiples middle powers"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Frontier AI Adaptation",
+      "shortname": "Adaptation",
+      "description": "Middle powers NO pueden ganar frontier AI race; ADAPTEN frontier AI a contextos locales",
+      "url": "https://www.thefai.org/posts/the-race-worth-winning-middle-powers-in-the-age-of-machine-intelligence",
+      "philosophy": "Frontier AI (US/China) es inevitable; asegurar que sirva intereses nacionales",
+      "mechanism": [
+        "Asegurar acceso duradero a frontier AI (contratos, arrangements técnicos)",
+        "Adaptar sector público para usar AI responsablemente",
+        "Identificar valuable bottlenecks en supply chain AI global",
+        "Redistribuir recursos cuando AI centraliza riqueza (labor → capital)"
+      ],
+      "requirements": "Instituciones fuertes, capacidad técnica para integración",
+      "advantage": "Realista - AI avanzada YA EXISTE; enfocarse en adaptación local",
+      "timeline_urgency": "Inacción erosiona state legitimacy, media-term disaster",
+      "latam_applicability": "ALTA - Bolivia puede adaptar AI existente a governance needs",
+      "countries_pursuing": [
+        "Brasil",
+        "México",
+        "Otros LatAm"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Multinational Advanced AI Development (Sovereign Development)",
+      "shortname": "Sovereign Dev",
+      "description": "Mid-sized economías colaboran para CONSTRUIR IA avanzada propia",
+      "url": "https://www.oxfordmartin.ox.ac.uk/publications/a-blueprint-for-multinational-advanced-ai-development",
+      "philosophy": "No depender de US/China; desarrollar capacidad regional independiente",
+      "mechanism": [
+        "Pool computing resources (CERN model)",
+        "Atrae talentos con recursos + ethical frameworks",
+        "Comparte datasets domain-specific",
+        "R&D estratégico en áreas donde scale NO es determinante",
+        "Posicionarse como 'trusted AI provider' globalmente"
+      ],
+      "requirements": "Coordinación multinacional, funding significativo, instituciones fuertes",
+      "advantage": "Soberanía tecnológica; no depender de otros",
+      "timeline_urgency": "Before geopolitical dependencies become entrenched (5-10 años critical)",
+      "latam_applicability": "MEDIA-ALTA - LatAm podría formar 'Bridge Powers' coalition",
+      "countries_pursuing": [
+        "Europa (considerando)",
+        "Potencialmente LatAm coalition"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Preparedness (Acknowledgment + Readiness)",
+      "shortname": "Preparedness",
+      "description": "Aceptar que AGI probablemente viene de US/China 2030-2040; PREPARARSE",
+      "url": "https://cfg.eu/the-geopolitics-of-agi/",
+      "philosophy": "AGI es likely inevitable desde US/China; mejor estar ready que sorprendido",
+      "mechanism": [
+        "Evaluación de readiness actual (UNESCO RAM, OECD data)",
+        "Preparar workforce para AI disruption",
+        "Preparar instituciones para AI integration",
+        "Desarrollar governance frameworks por adelantado"
+      ],
+      "requirements": "Assessment metodológico, strategic planning, institutional reform",
+      "advantage": "Práctico, no requiere prevención imposible; focus en adaptabilidad",
+      "timeline_urgency": "2030-2040 es cuando AGI puede emerger; actuar ahora",
+      "latam_applicability": "MUY ALTA - Bolivia puede hacer readiness assessment",
+      "countries_pursuing": [
+        "Europa",
+        "Singapur",
+        "Otros middle powers"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Multilingual Safety (Culturally-Aware Alignment)",
+      "shortname": "Multilingual Safety",
+      "description": "Asegurar que quando AI llega, sea SEGURA en idiomas + contextos LatAm",
+      "url": "https://arxiv.org/abs/2602.13867",
+      "philosophy": "Current safety mechanisms fallan en low-resource languages y contextos culturales",
+      "mechanism": [
+        "Parameter-efficient safety steering (per-language tuning)",
+        "Culturally-grounded evaluation frameworks",
+        "Community-participatory harm identification (red-teaming local)",
+        "Benchmarks safety para español, quechua, aymara"
+      ],
+      "requirements": "Expertise en multilingual AI, community engagement, datasets",
+      "advantage": "Technical, implementable; aligned con deployment risks reales",
+      "timeline_urgency": "NOW - benchmarks y tools necesarios ANTES que AI avanzada impacte LatAm",
+      "latam_applicability": "CRÍTICA - es donde LatAm tiene unique advantage",
+      "countries_pursuing": [
+        "Iniciativas regionales",
+        "Global South focus"
+      ]
+    }
+  ],
+  "comparison": {
+    "headers": [
+      "Strategy",
+      "Assumption",
+      "Feasibility",
+      "LatAm Fit",
+      "Timeline",
+      "Requires"
+    ],
+    "rows": [
+      {
+        "strategy": "ASI Prevention",
+        "assumption": "ASI dapat ser prevenido via coordination",
+        "feasibility": "Medium",
+        "latam_fit": "Medium",
+        "timeline": "5-10 años",
+        "requires": "Multilateral coordination"
+      },
+      {
+        "strategy": "Adaptation",
+        "assumption": "Frontier AI es inevitable; adapten localmente",
+        "feasibility": "High",
+        "latam_fit": "High",
+        "timeline": "NOW - 5 años",
+        "requires": "Strong institutions, technical capacity"
+      },
+      {
+        "strategy": "Sovereign Dev",
+        "assumption": "LatAm puede desarrollar IA competitiva regionalmente",
+        "feasibility": "Medium",
+        "latam_fit": "High",
+        "timeline": "10-15 años",
+        "requires": "Massive funding, multinational coordination"
+      },
+      {
+        "strategy": "Preparedness",
+        "assumption": "AGI viene 2030-2040; better prepared than surprised",
+        "feasibility": "High",
+        "latam_fit": "Very High",
+        "timeline": "NOW - 2030",
+        "requires": "Strategic planning, institutional readiness"
+      },
+      {
+        "strategy": "Multilingual Safety",
+        "assumption": "Safety en idiomas Global South = competitive advantage",
+        "feasibility": "Very High",
+        "latam_fit": "Critical",
+        "timeline": "NOW - 3 años",
+        "requires": "Technical expertise, community engagement"
+      }
+    ]
+  },
+  "note": "Estos son enfoques diferentes. LatAm puede combinar múltiples, pero cada uno tiene implicaciones estratégicas distintas."
+}

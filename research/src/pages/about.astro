@@ -1,0 +1,116 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Sobre">
+  <!-- Page Header -->
+  <section class="bg-gradient-to-br from-primary to-primary-dark text-white py-16 px-4">
+    <div class="container-max text-center">
+      <h1>Sobre Este Hub</h1>
+      <p class="text-xl font-light opacity-95 mt-4">Metodología, equipo, y visión</p>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="py-16 px-4">
+    <div class="container-max max-w-3xl space-y-12">
+      <!-- Equipo -->
+      <div class="card p-8">
+        <h2 class="mb-4">Equipo</h2>
+        <p class="text-slate-600 dark:text-slate-400 mb-4">
+          Este hub fue construido por 5 personas apasionadas por AI Safety en América Latina:
+        </p>
+        <ul class="space-y-3 text-sm text-slate-600 dark:text-slate-400">
+          <li><strong>Research Lead</strong> - Investigación y análisis académico</li>
+          <li><strong>Design</strong> - Experiencia visual y arquitectura de información</li>
+          <li><strong>Development</strong> - Implementación técnica (Astro + Tailwind)</li>
+          <li><strong>Data & Validation</strong> - Verificación de links y fuentes</li>
+          <li><strong>Project Lead</strong> - Coordinación y visión general</li>
+        </ul>
+      </div>
+
+      <!-- Metodología -->
+      <div class="card p-8">
+        <h2 class="mb-4">Metodología</h2>
+        <div class="space-y-4 text-sm text-slate-600 dark:text-slate-400">
+          <p>
+            <strong>Enfoque sistemático:</strong> Compilamos 6 batches de investigación que van desde literatura foundacional hasta análisis de gaps de implementación.
+          </p>
+          <p>
+            <strong>LatAm-first:</strong> Toda la investigación está enfocada EXCLUSIVAMENTE en América Latina. Analizamos herramientas globales pero con lentes regionales.
+          </p>
+          <p>
+            <strong>Orientado a acción:</strong> No es solo investigación - incluye 8 oportunidades concretas de proyecto que podés empezar durante el hackathon.
+          </p>
+          <p>
+            <strong>Open source:</strong> Todos los datos, análisis, y este mismo hub están disponibles para que otros puedan iterar.
+          </p>
+        </div>
+      </div>
+
+      <!-- Fuentes -->
+      <div class="card p-8">
+        <h2 class="mb-4">Fuentes y Referencias</h2>
+        <div class="space-y-3 text-sm text-slate-600 dark:text-slate-400">
+          <p>
+            <strong>80+ recursos verificados</strong> - Desde papers académicos (Amodei et al., NIST AI Risk Management Framework) hasta herramientas prácticas (SESGO, AraSafe, Promptfoo).
+          </p>
+          <p>
+            <strong>Frameworks internacionales</strong> - UNESCO (Readiness Assessment Methodology), OECD.AI (Policy Navigator), Global Index on Responsible AI.
+          </p>
+          <p>
+            <strong>Regulación actual</strong> - Brazil's AI Law (PL 2.338/2023), AGILE Index 2025, ILIA 2025.
+          </p>
+          <p>
+            <strong>Comunidades regionales</strong> - BAISH (Argentina), AI Safety Mexico, AI Safety Brazil.
+          </p>
+        </div>
+      </div>
+
+      <!-- Stack Técnico -->
+      <div class="card p-8">
+        <h2 class="mb-4">Stack Técnico</h2>
+        <div class="space-y-2 text-sm">
+          <p><strong>Framework:</strong> <a href="https://astro.build" target="_blank" class="text-primary hover:underline">Astro</a> - Static Site Generator rápido y moderno</p>
+          <p><strong>Styling:</strong> <a href="https://tailwindcss.com" target="_blank" class="text-primary hover:underline">Tailwind CSS</a> - Utility-first CSS con dark mode completo</p>
+          <p><strong>Fuentes:</strong> Inter (body) + JetBrains Mono (code)</p>
+          <p><strong>Hosting:</strong> Static output (build: `npm run build`)</p>
+          <p><strong>Accessibility:</strong> WCAG AA compliant - Contrastes, focus states, semantic HTML</p>
+        </div>
+      </div>
+
+      <!-- Impacto -->
+      <div class="card p-8 bg-gradient-to-br from-primary/10 to-accent/10">
+        <h2 class="mb-4">Impacto Esperado</h2>
+        <div class="space-y-3 text-sm text-slate-600 dark:text-slate-400">
+          <p>
+            ✓ <strong>Educación:</strong> 100+ personas en el hackathon con acceso a investigación compilada
+          </p>
+          <p>
+            ✓ <strong>Acción:</strong> 8 equipos trabajando en proyectos identificados durante el hackathon
+          </p>
+          <p>
+            ✓ <strong>Comunidad:</strong> Conexiones entre investigadores, hackers, y organizaciones en LatAm
+          </p>
+          <p>
+            ✓ <strong>Legado:</strong> Hub que evoluciona después del hackathon, con updates y nuevos recursos
+          </p>
+        </div>
+      </div>
+
+      <!-- Visión -->
+      <div class="card p-8">
+        <h2 class="mb-4">Visión 2027+</h2>
+        <p class="text-slate-600 dark:text-slate-400 mb-4">
+          Propuesta: crear <strong>LatAm AI Safety Institute</strong> que coordine:
+        </p>
+        <ul class="space-y-2 text-sm text-slate-600 dark:text-slate-400 list-disc list-inside">
+          <li>Investigación colaborativa entre países</li>
+          <li>Implementación de regulaciones con estándares comunes</li>
+          <li>Desarrollo de capacidad técnica en el sur global</li>
+          <li>LatAm como referente de AI safety para otros regiones</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</Layout>

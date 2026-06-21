@@ -1,0 +1,184 @@
+{
+  "organizations": [
+    {
+      "id": 1,
+      "name": "BAISH",
+      "full_name": "Buenos Aires AI Safety Hub",
+      "country": "Argentina",
+      "city": "Buenos Aires",
+      "url": "https://www.baish.com.ar/en",
+      "type": "Community Hub",
+      "mission": "Cultivar talento y investigación en AI safety. De 'Curious to Contributing'",
+      "description": "Hub en Buenos Aires dedicado a desarrollo de talento en AI safety",
+      "activities": [
+        "Educational Courses (Technical AI Safety via BlueDot Impact + Governance)",
+        "Research Sprints - hands-on project-based learning",
+        "Talent Network - career development + job connections",
+        "Community Building - 120+ members en chat groups"
+      ],
+      "focus_areas": [
+        "Technical Safety",
+        "AI Governance",
+        "Workforce Development"
+      ],
+      "size": "120+ community members",
+      "status": "Active",
+      "hackathon_role": "Potential mentors, collaborators",
+      "contact_info": "See website",
+      "how_to_engage": "Contactarlos para mentorship, posible colaboración con tu equipo"
+    },
+    {
+      "id": 2,
+      "name": "AI Safety Mexico",
+      "full_name": "AI Safety Mexico",
+      "country": "Mexico",
+      "cities": ["Mérida", "Guadalajara"],
+      "url": "https://www.aismx.org/",
+      "type": "Research + Education Organization",
+      "mission": "Investigar, entrenar, y construir comunidad alrededor de AI safety",
+      "description": "Establecer fundaciones técnicas y de gobernanza para que México tome decisiones informadas sobre IA",
+      "activities": [
+        "Research - Collaborative work on alignment, interpretability, technical governance",
+        "Programs - Courses adapting AI safety frameworks to Mexican context",
+        "Projects - VIGÍA (monitors Mexico's AI regulatory ecosystem), AI Safety Connect",
+        "Organizing Global South AI Safety Hackathon"
+      ],
+      "focus_areas": [
+        "Technical Safety",
+        "AI Governance",
+        "Regulatory Monitoring"
+      ],
+      "size": "Multidisciplinary team (researchers, engineers, professionals)",
+      "status": "Active + Growing",
+      "hackathon_role": "ORGANIZERS - mentores disponibles, vested interest en tu éxito",
+      "contact_info": "Available through website and Discord",
+      "how_to_engage": "Contactarlos para mentoría DIRECTA - son los organizadores",
+      "key_project": "VIGÍA - regulatory landscape monitor (inspiration para Bolivia)"
+    },
+    {
+      "id": 3,
+      "name": "AI Safety Brazil",
+      "full_name": "AI Safety Brazil",
+      "country": "Brazil",
+      "city": "São Paulo region",
+      "url": "https://aisafetybrazil.org/",
+      "type": "Community Organization (Non-profit)",
+      "mission": "Educar, inspirar, implementar prácticas que aseguran IA segura, transparente, aligned con valores humanos",
+      "description": "Largest AI safety community en Brasil - conecta profesionales, researchers, entrepreneurs, ciudadanos, policymakers",
+      "activities": [
+        "Community Building - Largest AI safety network in Brazil",
+        "Education - Training on bias, ethics, alignment, systemic risks",
+        "Implementation - Actual deployment of safe AI practices",
+        "Policy Engagement - Working with Brazil's new AI law (PL 2.338)"
+      ],
+      "focus_areas": [
+        "Bias & Ethics",
+        "AI Alignment",
+        "Systemic Risks",
+        "Regulatory Implementation"
+      ],
+      "size": "Largest community in Brazil",
+      "status": "Active + Implementing",
+      "hackathon_role": "Potential collaborators, regulatory expertise",
+      "contact_info": "See website",
+      "how_to_engage": "Contactarlos si tu proyecto toca regulación o cumplimiento de ley",
+      "key_expertise": "Implementación de PL 2.338/2023 - el primer marco integral de IA en LatAm"
+    },
+    {
+      "id": 4,
+      "name": "BlueDot Impact",
+      "full_name": "BlueDot Impact",
+      "country": "UK/USA",
+      "cities": ["London", "San Francisco"],
+      "url": "https://bluedot.org/?from_site=aisf",
+      "type": "Talent Accelerator",
+      "mission": "Talento para IA beneficial y societal resilience",
+      "description": "Leading talent accelerator - ayuda profesionales a influir en trayectoria de IA",
+      "activities": [
+        "Free AI Safety Courses",
+        "Career Support",
+        "Global Networking Events",
+        "Startup Acceleration"
+      ],
+      "impact": "7,000+ trained professionals; 25% land impactful roles within 6 months",
+      "alumni_orgs": [
+        "Anthropic",
+        "Google DeepMind",
+        "UK AI Security Institute"
+      ],
+      "status": "Active + Global",
+      "hackathon_role": "Resources / Courses",
+      "how_to_engage": "Usar sus cursos gratuitos como base para capacitación del equipo"
+    },
+    {
+      "id": 5,
+      "name": "UNESCO Global Hub on AI Ethics",
+      "full_name": "UNESCO Global Hub on AI Ethics",
+      "country": "International (UNESCO)",
+      "url": "https://www.unesco.org/ethics-ai/en/global-hub",
+      "type": "International Framework Organization",
+      "mission": "Trackear y facilitar implementación de UNESCO Recommendation on Ethics of AI",
+      "description": "Central resource for countries implementing UNESCO's responsible AI framework",
+      "key_tool": "Readiness Assessment Methodology (RAM) - structured assessment para medir AI readiness",
+      "activities": [
+        "Country Profiles - document AI landscape per country",
+        "Readiness Assessments",
+        "Implementation Support"
+      ],
+      "coverage": "Organized by region: Africa, Arab States, Asia-Pacific, Europe, LatAm & Caribbean",
+      "status": "Ongoing + Accessible",
+      "hackathon_role": "Framework provider - Bolivia puede usar RAM",
+      "how_to_engage": "Bolivia podría aplicar RAM methodology para auto-evaluation"
+    },
+    {
+      "id": 6,
+      "name": "OECD.AI",
+      "full_name": "OECD AI Policy Navigator",
+      "country": "International (OECD)",
+      "url": "https://oecd.ai/en/dashboards/overview",
+      "type": "International Policy Database",
+      "mission": "Central resource para tracking AI policies públicas",
+      "description": "Dashboard living mostrando iniciativas de IA de 80+ jurisdicciones",
+      "tracked_data": [
+        "Government AI laws and regulations",
+        "National AI strategies",
+        "Risk management approaches",
+        "Policy responses to opportunities/challenges"
+      ],
+      "features": "Updated by official country contacts + OECD experts",
+      "status": "Active + Maintained",
+      "hackathon_role": "Data source - comparar políticas LatAm vs globales",
+      "how_to_engage": "Usar data para análisis comparativo regional"
+    }
+  ],
+  "mentors_from_hackathon": [
+    {
+      "name": "Carlos Giudice",
+      "organization": "EquiStamp / Redwood Research",
+      "focus": "AI Control",
+      "background": "6 years ML engineer at MercadoLibre, 1 year at CERN",
+      "role_in_hackathon": "Mentor",
+      "co_organizes": "BAISH (Buenos Aires)",
+      "latam_connection": "Argentina"
+    },
+    {
+      "name": "Angel Tenorio",
+      "organization": "AI Safety Mexico",
+      "focus": "Technical Safety, Education",
+      "background": "Senior Software Engineer",
+      "role_in_hackathon": "Mentor + Hub Organizer",
+      "co_organizes": "AI Safety Mexico",
+      "latam_connection": "Mexico"
+    },
+    {
+      "name": "Luis Enrique Urtubey De Césaris",
+      "organization": "CEGIA (Centro Estudios Gobernanza IA)",
+      "focus": "AI Governance, Policy",
+      "background": "Director of Strategy, Brazil AI Act expert",
+      "role_in_hackathon": "Speaker",
+      "expertise": "Brazil's PL 2.338/2023 implementation",
+      "latam_connection": "Brazil"
+    }
+  ],
+  "note": "Estas organizaciones NO son competencia - son ALIADOS. La mayoría quiere que sucedan proyectos como el tuyo."
+}

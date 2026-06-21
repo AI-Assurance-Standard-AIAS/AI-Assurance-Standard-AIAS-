@@ -1,0 +1,394 @@
+{
+  "resources": [
+    {
+      "id": 1,
+      "name": "Connected Papers",
+      "url": "https://www.connectedpapers.com/",
+      "type": "Literature Search",
+      "description": "Grafo visual de papers académicos y sus relaciones",
+      "usage": "Explorar landscape de un tema en AI safety",
+      "status": "active",
+      "latam_context": "Útil para encontrar papers sobre IA safety en español"
+    },
+    {
+      "id": 2,
+      "name": "ArXiv Explorer",
+      "url": "https://arxivxplorer.com/",
+      "type": "Literature Search",
+      "description": "Búsqueda semántica en ArXiv (no solo texto)",
+      "usage": "Encontrar papers recientes en AI safety, multilingual models",
+      "status": "active",
+      "latam_context": "Buscar trabajos en idiomas de bajo recurso"
+    },
+    {
+      "id": 3,
+      "name": "Elicit",
+      "url": "https://elicit.com/",
+      "type": "Literature Search",
+      "description": "AI platform que busca, resume y extrae datos de 125M+ papers",
+      "usage": "Hacer revisiones sistemáticas de literatura automáticamente",
+      "status": "active",
+      "latam_context": "Compilar qué existe sobre seguridad de IA en LatAm"
+    },
+    {
+      "id": 4,
+      "name": "Archive.ph",
+      "url": "https://archive.ph/",
+      "type": "Literature Search",
+      "description": "Bypasear paywalls y acceder a papers pagos",
+      "usage": "Acceso a papers de investigadores sin presupuesto",
+      "status": "active",
+      "latam_context": "Esencial para acceder a publicaciones sin suscripción"
+    },
+    {
+      "id": 5,
+      "name": "HuggingFace Papers",
+      "url": "https://huggingface.co/papers/trending",
+      "type": "Literature Search",
+      "description": "Papers trending en machine learning/AI community",
+      "usage": "Descubrir investigación que el community considera importante",
+      "status": "active",
+      "latam_context": "Ver qué investigan otros países en seguridad"
+    },
+    {
+      "id": 6,
+      "name": "HuggingFace Datasets",
+      "url": "https://huggingface.co/docs/datasets/en/index",
+      "type": "Literature Search",
+      "description": "Documentación de datasets en machine learning",
+      "usage": "Encontrar datasets públicos para evaluaciones",
+      "status": "active",
+      "latam_context": "Buscar datasets en español o de contextos LatAm"
+    },
+    {
+      "id": 7,
+      "name": "AGILE Index 2025",
+      "url": "https://arxiv.org/abs/2507.11546",
+      "type": "Governance",
+      "description": "Framework para evaluar gobernanza de IA en 40 países (4 Pillars, 17 Dimensions, 43 Indicators)",
+      "usage": "Aplicar metodología a Bolivia/LatAm específicamente",
+      "status": "active",
+      "latam_context": "Bolivia podría usar AGILE para auto-evaluación de gobernanza"
+    },
+    {
+      "id": 8,
+      "name": "Government AI Readiness Index 2025",
+      "url": "https://oxfordinsights.com/ai-readiness/government-ai-readiness-index-2025/",
+      "type": "Governance",
+      "description": "Índice de preparación de IA en 195 gobiernos",
+      "usage": "Comparar readiness de Bolivia vs otros países",
+      "status": "active",
+      "latam_context": "Benchmark regional para estrategia nacional"
+    },
+    {
+      "id": 9,
+      "name": "Global Index on Responsible AI",
+      "url": "https://www.global-index.ai/",
+      "type": "Governance",
+      "description": "Mide progreso hacia responsible AI en 138 países (human-rights based)",
+      "usage": "Evaluar si IA en LatAm respeta derechos humanos",
+      "status": "active",
+      "latam_context": "Análisis regional de IA responsable en LatAm"
+    },
+    {
+      "id": 10,
+      "name": "Aequitas",
+      "url": "https://github.com/dssg/aequitas",
+      "type": "Bias Auditing",
+      "description": "Open-source toolkit para auditar bias en modelos ML",
+      "usage": "Identificar discriminación en sistemas de IA",
+      "status": "active",
+      "latam_context": "Auditar modelos desplegados en LatAm por bias regional"
+    },
+    {
+      "id": 11,
+      "name": "Unsupervised Bias Detection",
+      "url": "https://github.com/NGO-Algorithm-Audit/unsupervised-bias-detection",
+      "type": "Bias Auditing",
+      "description": "Detecta bias SIN datos protegidos (HBAC algorithm)",
+      "usage": "Auditar bias cuando no se tienen atributos demográficos",
+      "status": "active",
+      "latam_context": "Crítico para LatAm donde datos sensibles son escasos"
+    },
+    {
+      "id": 12,
+      "name": "DeepSafe Toolkit",
+      "url": "https://github.com/AI45Lab/DeepSafe",
+      "type": "Evaluation",
+      "description": "Integra 20+ safety benchmarks con pipeline YAML-driven",
+      "usage": "Evaluar seguridad de modelos de IA rápidamente",
+      "status": "active",
+      "latam_context": "Pipeline unificada para evaluaciones regionales"
+    },
+    {
+      "id": 13,
+      "name": "Promptfoo",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "type": "Evaluation",
+      "description": "Open-source LLM evaluation con testing multilingual",
+      "usage": "Probar seguridad de modelos en múltiples idiomas",
+      "status": "active",
+      "latam_context": "Testear modelos en español, quechua, aymara"
+    },
+    {
+      "id": 14,
+      "name": "LightEval",
+      "url": "https://github.com/huggingface/lighteval",
+      "type": "Evaluation",
+      "description": "Evaluación ligera y configurable de LLMs",
+      "usage": "Setup rápido para benchmarking sin dependencias pesadas",
+      "status": "active",
+      "latam_context": "Evaluación accesible sin infraestructura cara"
+    },
+    {
+      "id": 15,
+      "name": "ControlArena",
+      "url": "https://github.com/UKGovernmentBEIS/control-arena",
+      "type": "Evaluation",
+      "description": "Framework para evaluación de AI control en agentes",
+      "usage": "Evaluar seguridad de sistemas agenticos",
+      "status": "active",
+      "latam_context": "Cuando IA se usa en sistemas autónomos en gobierno/empresa"
+    },
+    {
+      "id": 16,
+      "name": "CREST",
+      "url": "https://arxiv.org/abs/2512.02711",
+      "type": "Multilingual Safety",
+      "description": "Universal safety guardrails para 100 idiomas (0.5B params)",
+      "usage": "Safety mechanisms que funcionan en idiomas de bajo recurso",
+      "status": "active",
+      "latam_context": "Modelo para crear safety para español, quechua, aymara"
+    },
+    {
+      "id": 17,
+      "name": "AraSafe Benchmark",
+      "url": "https://github.com/qcri/AraSafe-benchmark",
+      "type": "Multilingual Safety",
+      "description": "PRIMER benchmark nativo de seguridad para árabe (12k human + 12k synthetic)",
+      "usage": "Template para crear benchmark específico para idiomas",
+      "status": "active",
+      "latam_context": "MODELO a replicar para benchmark en español/quechua"
+    },
+    {
+      "id": 18,
+      "name": "SESGO",
+      "url": "https://github.com/mvrobles/SESGO",
+      "type": "Multilingual Safety",
+      "description": "Evaluación de bias en modelos en ESPAÑOL (4000+ prompts LatAm)",
+      "usage": "Auditar bias en modelos para contextos latinos",
+      "status": "active",
+      "latam_context": "DIRECTAMENTE APLICABLE - evalúa biases en LatAm"
+    },
+    {
+      "id": 19,
+      "name": "Brazil's AI Law - PL 2.338/2023",
+      "url": "https://regulations.ai/regulations/RAI-BR-NA-PDLN2XX-2023",
+      "type": "Regulatory",
+      "description": "Primera regulación integral de IA en LatAm (risk-based approach)",
+      "usage": "Modelo para regulación LatAm, requirements claros para compliance",
+      "status": "active",
+      "latam_context": "Bolivia puede adaptar este framework para regulación nacional"
+    },
+    {
+      "id": 20,
+      "name": "ILIA 2025 - Índice Latinoamericano",
+      "url": "https://indicelatam.cl/",
+      "type": "Regulatory",
+      "description": "Mide progreso de IA en 19 países LatAm (Enabling, R&D, Governance)",
+      "usage": "Ver dónde está Bolivia en ranking regional, identificar gaps",
+      "status": "active",
+      "latam_context": "DATA para análisis comparativo Bolivia vs LatAm"
+    },
+    {
+      "id": 21,
+      "name": "DarkBench",
+      "url": "https://arxiv.org/abs/2503.10728",
+      "type": "Evaluation",
+      "description": "Benchmark de dark patterns en LLMs (660 prompts, 6 categorías)",
+      "usage": "Detectar manipulación, brand bias, sycophancy en modelos",
+      "status": "active",
+      "latam_context": "Adaptar para detectar dark patterns en modelos españoles"
+    },
+    {
+      "id": 22,
+      "name": "Bridging the Multilingual Safety Divide",
+      "url": "https://arxiv.org/abs/2602.13867",
+      "type": "Multilingual Safety",
+      "description": "Framework para safety culturalmente consciente en idiomas Global South",
+      "usage": "Metodología para safety que respete contextos culturales",
+      "status": "active",
+      "latam_context": "Safety que entienda contextos específicos de LatAm"
+    },
+    {
+      "id": 23,
+      "name": "Concrete Problems in AI Safety",
+      "url": "https://arxiv.org/abs/1606.06565",
+      "type": "Foundations",
+      "description": "Paper fundador: 5 core AI safety problems (2016)",
+      "usage": "Entender bases teóricas de AI safety",
+      "status": "active",
+      "latam_context": "Referencia pero limitada a perspectiva de frontier labs (US)"
+    },
+    {
+      "id": 24,
+      "name": "BlueDot Impact",
+      "url": "https://bluedot.org/?from_site=aisf",
+      "type": "Education",
+      "description": "Talent accelerator para AI safety (7000+ trained, 25% get jobs en 6 meses)",
+      "usage": "Cursos gratuitos en AI safety",
+      "status": "active",
+      "latam_context": "Cursos pueden servir como base para programas LatAm"
+    },
+    {
+      "id": 25,
+      "name": "OECD.AI Policy Navigator",
+      "url": "https://oecd.ai/en/dashboards/overview",
+      "type": "Governance",
+      "description": "Dashboard que trackea políticas de IA de 80+ jurisdicciones",
+      "usage": "Ver qué hacen otros países, aprender mejores prácticas",
+      "status": "active",
+      "latam_context": "Comparar políticas LatAm vs globales"
+    },
+    {
+      "id": 26,
+      "name": "UNESCO Global Hub on AI Ethics",
+      "url": "https://www.unesco.org/ethics-ai/en/global-hub",
+      "type": "Governance",
+      "description": "Platform para trackear progreso de países en AI ethics (RAM - Readiness Assessment Methodology)",
+      "usage": "Framework UNESCO que Bolivia puede usar para auto-evaluación",
+      "status": "active",
+      "latam_context": "Bolivia puede aplicar RAM para readiness assessment"
+    },
+    {
+      "id": 27,
+      "name": "UNESCO Ethical Impact Assessment",
+      "url": "https://www.unesco.org/ethics-ai/en/eia",
+      "type": "Governance",
+      "description": "6-step tool para evaluar sistemas de IA contra principios UNESCO",
+      "usage": "Evaluación participatoria de seguridad de sistemas de IA",
+      "status": "active",
+      "latam_context": "Metodología para que comunidades evalúen IA en su contexto"
+    },
+    {
+      "id": 28,
+      "name": "How AI Safety Is Getting Middle Powers Wrong",
+      "url": "https://writing.antonleicht.me/p/how-ai-safety-is-getting-middle-powers",
+      "type": "Geopolitics",
+      "description": "Crítica: AI safety pide a middle powers sacrificar intereses nacionales",
+      "usage": "Entender por qué LatAm necesita enfoque regional propio",
+      "status": "active",
+      "latam_context": "CRÍTICO - explica por qué este hackathon existe"
+    },
+    {
+      "id": 29,
+      "name": "The Early Death of International AI Governance",
+      "url": "https://writing.antonleicht.me/p/the-early-death-of-international",
+      "type": "Geopolitics",
+      "description": "Los tratados internacionales de IA no funcionarán; prepararse para gobernanza reactiva",
+      "usage": "Entender que soluciones internacionales son limitadas",
+      "status": "active",
+      "latam_context": "LatAm debe construir soluciones NACIONALES, no esperar globales"
+    },
+    {
+      "id": 30,
+      "name": "Why Global South Countries Need to Care About Highly Capable AI",
+      "url": "https://www.cigionline.org/publications/why-global-south-countries-need-to-care-about-highly-capable-ai/",
+      "type": "Geopolitics",
+      "description": "CIGI analysis: Global South debe proactivamente engajar con frontier AI risks",
+      "usage": "Entender por qué LatAm debe actuar ahora",
+      "status": "active",
+      "latam_context": "Policy paper para convencer stakeholders"
+    },
+    {
+      "id": 31,
+      "name": "Moving Beyond the Term 'Global South' in AI Ethics and Policy",
+      "url": "https://hai.stanford.edu/policy/moving-beyond-the-term-global-south-in-ai-ethics-and-policy",
+      "type": "Geopolitics",
+      "description": "Crítica al término 'Global South' - flattening de realidades regionales",
+      "usage": "Entender que LatAm tiene contexto único diferente a Africa/Asia",
+      "status": "active",
+      "latam_context": "Justifica por qué este hub es LatAm-specific"
+    },
+    {
+      "id": 32,
+      "name": "How Middle Powers Can Weather US and Chinese AI Dominance",
+      "url": "https://www.chathamhouse.org/2026/02/how-middle-powers-can-weather-us-and-chinese-ai-dominance",
+      "type": "Strategy",
+      "description": "Estrategias para que middle powers naviguen dominancia US/China",
+      "usage": "Identificar opciones estratégicas para LatAm",
+      "status": "active",
+      "latam_context": "Como puede LatAm no quedarse atrás"
+    },
+    {
+      "id": 33,
+      "name": "ASI Prevention Coalition",
+      "url": "https://asi-prevention.com/",
+      "type": "Strategy",
+      "description": "Propuesta: middle powers formen coalición para prevenir superinteligencia",
+      "usage": "Una de las 5 estrategias que LatAm podría adoptar",
+      "status": "active",
+      "latam_context": "Bolivia podría unirse a coalición de middle powers"
+    },
+    {
+      "id": 34,
+      "name": "The Race Worth Winning: Middle Powers in the Age of Machine Intelligence",
+      "url": "https://www.thefai.org/posts/the-race-worth-winning-middle-powers-in-the-age-of-machine-intelligence",
+      "type": "Strategy",
+      "description": "Middle powers no pueden ganar frontier AI race; adapten frontier AI a contextos locales",
+      "usage": "Segunda estrategia - adaptation vs sovereing development",
+      "status": "active",
+      "latam_context": "Alternativa realista: adaptar AI extranjera a LatAm"
+    },
+    {
+      "id": 35,
+      "name": "A Blueprint for Multinational Advanced AI Development",
+      "url": "https://www.oxfordmartin.ox.ac.uk/publications/a-blueprint-for-multinational-advanced-ai-development",
+      "type": "Strategy",
+      "description": "Tercera estrategia: mid-sized economies colaboren para desarrollar IA propia",
+      "usage": "Como LatAm podría construir capacidad de IA regional",
+      "status": "active",
+      "latam_context": "LatAm pool resources para IA development (CERN model)"
+    },
+    {
+      "id": 36,
+      "name": "Europe and the Geopolitics of AGI",
+      "url": "https://cfg.eu/the-geopolitics-of-agi/",
+      "type": "Strategy",
+      "description": "Cuarta estrategia: preparedness - Europa se prepara para AGI 2030-2040",
+      "usage": "Modelo de preparedness que LatAm puede adaptar",
+      "status": "active",
+      "latam_context": "Bolivia readiness assessment para AGI era"
+    },
+    {
+      "id": 37,
+      "name": "BAISH - Buenos Aires AI Safety Hub",
+      "url": "https://www.baish.com.ar/en",
+      "type": "Organization",
+      "description": "Hub en Buenos Aires: talento, cursos, research sprints (120+ members)",
+      "usage": "Modelo de community-building para LatAm",
+      "status": "active",
+      "latam_context": "ALIADO - pueden mentorizar tu proyecto"
+    },
+    {
+      "id": 38,
+      "name": "AI Safety Mexico",
+      "url": "https://www.aismx.org/",
+      "type": "Organization",
+      "description": "Organiza Global South AI Safety Hackathon, research + training (Mérida-Guadalajara)",
+      "usage": "Mentores disponibles para tu proyecto",
+      "status": "active",
+      "latam_context": "ORGANIZADOR DEL HACKATHON - recurso directo"
+    },
+    {
+      "id": 39,
+      "name": "AI Safety Brazil",
+      "url": "https://aisafetybrazil.org/",
+      "type": "Organization",
+      "description": "Largest AI safety community en Brazil (educate, inspire, implement)",
+      "usage": "Recursos sobre implementación de regulación brasileña",
+      "status": "active",
+      "latam_context": "ALIADO - tienen experiencia con PL 2.338"
+    }
+  ]
+}
