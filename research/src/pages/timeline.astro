@@ -1,0 +1,108 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Timeline">
+  <!-- Page Header -->
+  <section class="bg-gradient-to-br from-slate-800 to-slate-900 text-white py-16 px-4">
+    <div class="container-max text-center">
+      <h1>Timeline: AI Safety en LatAm</h1>
+      <p class="text-xl font-light opacity-95 mt-4">2016-2027: La evolución del landscape</p>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="py-16 px-4">
+    <div class="container-max max-w-3xl">
+      <div class="relative">
+        {/* Timeline line */}
+        <div class="absolute left-8 top-0 bottom-0 w-1 bg-gradient-to-b from-primary to-accent"></div>
+
+        <div class="space-y-12">
+          {[
+            {
+              year: '2016',
+              title: 'Concrete Problems in AI Safety',
+              category: 'Foundations',
+              desc: 'Amodei et al. publican el paper foundacional que define 5 core AI safety problems',
+            },
+            {
+              year: '2020-2022',
+              title: 'UNESCO AI Ethics & OECD Guidelines',
+              category: 'Global Foundation',
+              desc: 'Se crean frameworks globales para AI responsible',
+            },
+            {
+              year: '2023',
+              title: 'Primeras comunidades en LatAm',
+              category: 'Regional Emergence',
+              desc: 'Se fundan BAISH (Buenos Aires), AI Safety Mexico',
+            },
+            {
+              year: '2024',
+              title: 'SESGO, AraSafe, Benchmarks Multilingual',
+              category: 'Acceleration',
+              desc: 'Se publican benchmarks para idiomas Global South',
+            },
+            {
+              year: 'Dic 2024',
+              title: "Brazil's AI Law (PL 2.338) Passes Senate",
+              category: 'Regulatory',
+              desc: 'Primer marco integral de IA regulación en LatAm',
+            },
+            {
+              year: 'Q1-Q2 2025',
+              title: 'AGILE Index 2025, ILIA 2025 Released',
+              category: 'Policy',
+              desc: 'Se publican índices que permiten medir AI progress en LatAm',
+            },
+            {
+              year: 'Jun 2025',
+              title: 'Bridging Multilingual Safety Divide Published',
+              category: 'Research',
+              desc: 'Paper sobre safety culturalmente consciente para idiomas Global South',
+            },
+            {
+              year: 'Jun 2026',
+              title: 'Global South AI Safety Hackathon',
+              category: 'Community',
+              desc: 'ESTE HUB - Primer hackathon panregional de IA Safety',
+            },
+            {
+              year: '2027+',
+              title: 'LatAm AI Safety Institute',
+              category: 'Vision',
+              desc: 'Instituto regional que coordina investigación e implementación',
+            },
+          ].map((event, idx) => (
+            <div class={`pl-24 pb-8 ${idx % 2 === 0 ? 'text-left' : 'text-left'}`}>
+              <div class="absolute left-2 w-12 h-12 rounded-full bg-primary flex items-center justify-center text-white font-bold text-sm">
+                ●
+              </div>
+              <div class="card p-6">
+                <div class="text-primary font-extrabold text-2xl mb-2">{event.year}</div>
+                <span class="text-xs font-semibold px-2 py-1 rounded bg-primary-light text-primary">
+                  {event.category}
+                </span>
+                <h4 class="font-bold text-lg mt-3 mb-2">{event.title}</h4>
+                <p class="text-slate-600 dark:text-slate-400 text-sm">{event.desc}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Summary -->
+      <div class="card p-8 mt-12 bg-slate-50 dark:bg-slate-800">
+        <p class="text-sm text-slate-700 dark:text-slate-300">
+          <strong>Patrón observado:</strong>
+        </p>
+        <ul class="text-sm text-slate-600 dark:text-slate-400 mt-3 space-y-2 list-disc list-inside">
+          <li>2016-2023: Foundations globales, LatAm escuchando</li>
+          <li>2023-2025: Primeras iniciativas regionales, frameworks específicos</li>
+          <li>2026+: Soluciones LatAm-native, potencial liderazgo global</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,111 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Ecosistema">
+  <!-- Page Header -->
+  <section class="bg-gradient-to-br from-accent to-accent-dark text-white py-16 px-4">
+    <div class="container-max text-center">
+      <h1>Ecosystem Map</h1>
+      <p class="text-xl font-light opacity-95 mt-4">Los actores clave, comunidades y hubs que construyen AI Safety en LatAm</p>
+    </div>
+  </section>
+
+  <!-- Nodes -->
+  <section class="py-16 px-4">
+    <div class="container-max">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+        {[
+          {
+            emoji: '🏛️',
+            name: 'BAISH',
+            location: 'Buenos Aires, Argentina',
+            type: 'Community Hub',
+            desc: 'Talent development hub con 120+ miembros. Ofrece cursos técnicos, research sprints, y networking.',
+            url: 'https://www.baish.com.ar/en',
+          },
+          {
+            emoji: '🎯',
+            name: 'AI Safety Mexico',
+            location: 'Mérida-Guadalajara, México',
+            type: 'Research + Education',
+            desc: 'Organiza Global South AI Safety Hackathon. Hace research original, training, y VIGÍA.',
+            url: 'https://www.aismx.org/',
+          },
+          {
+            emoji: '🌟',
+            name: 'AI Safety Brazil',
+            location: 'São Paulo, Brasil',
+            type: 'Community Organization',
+            desc: 'Largest AI safety community en Brasil. Implementando PL 2.338.',
+            url: 'https://aisafetybrazil.org/',
+          },
+          {
+            emoji: '🌍',
+            name: 'UNESCO Global Hub',
+            location: 'International',
+            type: 'Framework Provider',
+            desc: 'Proporciona RAM (Readiness Assessment) y EIA (Ethical Impact Assessment).',
+            url: 'https://www.unesco.org/ethics-ai/',
+          },
+          {
+            emoji: '📊',
+            name: 'OECD.AI',
+            location: 'International',
+            type: 'Policy Tracker',
+            desc: 'Dashboard que trackea políticas de IA de 80+ países.',
+            url: 'https://oecd.ai/',
+          },
+          {
+            emoji: '📚',
+            name: 'BlueDot Impact',
+            location: 'London/San Francisco',
+            type: 'Talent Accelerator',
+            desc: 'Cursos gratis en AI safety, career support. Alumni en Anthropic y DeepMind.',
+            url: 'https://bluedot.org/',
+          },
+        ].map((node) => (
+          <div class="card p-6">
+            <div class="text-4xl mb-4">{node.emoji}</div>
+            <h3 class="text-accent font-bold text-xl mb-1">{node.name}</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mb-3">📍 {node.location}</p>
+            <span class="text-xs font-semibold px-2 py-1 rounded bg-accent-light text-accent">
+              {node.type}
+            </span>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-4 mb-4">{node.desc}</p>
+            <a href={node.url} target="_blank" rel="noopener noreferrer" class="text-accent font-semibold hover:underline text-sm">
+              Visitar →
+            </a>
+          </div>
+        ))}
+      </div>
+
+      <!-- Layers -->
+      <div class="card p-8 bg-slate-50 dark:bg-slate-800">
+        <h2 class="mb-8">Estructura del Ecosistema (5 Layers)</h2>
+        <div class="space-y-6">
+          <div class="border-l-4 border-primary pl-6">
+            <h4 class="font-bold text-lg mb-2">1. Global Frameworks</h4>
+            <p class="text-slate-600 dark:text-slate-400 text-sm">UNESCO (RAM, EIA), OECD (Policy Navigator). Metodologias y data que cualquier pais puede usar.</p>
+          </div>
+          <div class="border-l-4 border-primary pl-6">
+            <h4 class="font-bold text-lg mb-2">2. Regional Communities</h4>
+            <p class="text-slate-600 dark:text-slate-400 text-sm">BAISH (Buenos Aires), AI Safety Mexico, AI Safety Brazil. Hubs locales que hacen research, educacion, y policy implementation.</p>
+          </div>
+          <div class="border-l-4 border-primary pl-6">
+            <h4 class="font-bold text-lg mb-2">3. Technical Tools & Benchmarks</h4>
+            <p class="text-slate-600 dark:text-slate-400 text-sm">DeepSafe, Promptfoo, LightEval, SESGO, AraSafe, CREST. Herramientas de codigo abierto adaptables.</p>
+          </div>
+          <div class="border-l-4 border-primary pl-6">
+            <h4 class="font-bold text-lg mb-2">4. Policy & Regulation</h4>
+            <p class="text-slate-600 dark:text-slate-400 text-sm">Brazil's PL 2.338/2023 (pionero en LatAm). Oportunidad para LatAm: adaptar frameworks brasileros.</p>
+          </div>
+          <div class="border-l-4 border-primary pl-6">
+            <h4 class="font-bold text-lg mb-2">5. Bolivia's Emerging Role</h4>
+            <p class="text-slate-600 dark:text-slate-400 text-sm">Este hackathon. Bolivia es estrategico: idiomas indigenas, contexto labor, oportunidad de liderar en multilingual safety.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
