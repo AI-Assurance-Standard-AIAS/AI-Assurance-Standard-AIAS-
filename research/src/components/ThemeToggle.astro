@@ -1,0 +1,22 @@
+---
+---
+
+<button
+  id="theme-toggle"
+  aria-label="Alternar tema oscuro/claro"
+  title="Alternar tema"
+  class="p-2 rounded-lg border border-slate-300 dark:border-slate-600 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
+>
+  <span class="moon block dark:hidden text-xl">🌙</span>
+  <span class="sun hidden dark:block text-xl">☀️</span>
+</button>
+
+<script>
+  const toggle = document.getElementById('theme-toggle');
+  if (toggle) {
+    toggle.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+    });
+  }
+</script>
