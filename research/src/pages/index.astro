@@ -1,0 +1,149 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const sections = [
+  { id: 'resources', title: 'Recursos', emoji: '📚', desc: '80+ herramientas y papers' },
+  { id: 'strategies', title: 'Estrategias', emoji: '🎯', desc: '5 enfoques para LatAm' },
+  { id: 'organizations', title: 'Comunidades', emoji: '🤝', desc: 'Actores clave en la región' },
+  { id: 'batches', title: 'Batches', emoji: '📦', desc: '6 tandas de investigación' },
+  { id: 'gaps', title: 'Oportunidades', emoji: '💡', desc: '8 proyectos pendientes' },
+  { id: 'timeline', title: 'Timeline', emoji: '📅', desc: '2016-2027: el viaje de IA Safety' },
+  { id: 'ecosystem', title: 'Ecosistema', emoji: '🌐', desc: 'Mapa de actores globales' },
+  { id: 'about', title: 'Sobre', emoji: 'ℹ️', desc: 'Metodología y equipo' },
+];
+
+const stats = [
+  { number: '6', label: 'Batches de Investigación' },
+  { number: '80+', label: 'Recursos Compilados' },
+  { number: '5', label: 'Estrategias Analizadas' },
+  { number: '8', label: 'Oportunidades de Proyecto' },
+  { number: '3', label: 'Comunidades Líderes' },
+  { number: '1', label: 'Movimiento Regional' },
+];
+
+const steps = [
+  { num: '1', title: 'Explora por Sección', desc: 'Navegá por recursos, estrategias, comunidades' },
+  { num: '2', title: 'Verifica Fuentes', desc: 'Todos los links están actualizados y verificados' },
+  { num: '3', title: 'Colabora', desc: 'Conectá con tu equipo y mentores del hackathon' },
+  { num: '4', title: 'Inspírate', desc: 'Usa los gaps como puntos de partida para tu proyecto' },
+];
+---
+
+<Layout title="Home">
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-primary to-primary-dark text-white py-20 px-4">
+    <div class="container-max text-center">
+      <h1 class="text-5xl font-extrabold mb-6">AI Safety en América Latina</h1>
+      <p class="text-xl font-light opacity-95 mb-8 max-w-2xl mx-auto">
+        Una exploración de frameworks, comunidades, herramientas y oportunidades para construir IA segura en la región
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <span class="badge">Investigación 2026</span>
+        <span class="badge">LatAm-Focused</span>
+        <span class="badge">6 Batches</span>
+        <span class="badge">80+ Recursos</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Disclaimer -->
+  <section class="bg-red-50 dark:bg-red-900/20 border-l-4 border-red-500 py-6 px-4">
+    <div class="container-max">
+      <p class="text-sm text-red-800 dark:text-red-200">
+        <strong>⚠️ Scope Claro:</strong> Esta investigación está enfocada <strong>EXCLUSIVAMENTE en América Latina</strong>. No incluye recursos de Asia, África u otras regiones. Si eres de otra región, consulta los recursos específicos de tu zona.
+      </p>
+    </div>
+  </section>
+
+  <!-- Navigation Cards -->
+  <section id="sections" class="py-20 px-4">
+    <div class="container-max">
+      <h2 class="text-center mb-12">Explora el Hub</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        {sections.map((section) => (
+          <a href={`/${section.id}`} class="card p-6 hover:scale-105 hover:shadow-lg">
+            <div class="text-4xl mb-4">{section.emoji}</div>
+            <h3 class="font-bold text-lg mb-2">{section.title}</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400">{section.desc}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="bg-slate-50 dark:bg-slate-800 py-20 px-4">
+    <div class="container-max">
+      <h2 class="text-center mb-12">Por los Números</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {stats.map((stat) => (
+          <div class="text-center">
+            <div class="text-5xl font-extrabold text-primary mb-2">{stat.number}</div>
+            <p class="text-slate-600 dark:text-slate-300">{stat.label}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Scope -->
+  <section class="py-20 px-4">
+    <div class="container-max">
+      <h2 class="text-center mb-12">Alcance Geográfico</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-green-50 dark:bg-green-900/20 border-l-4 border-accent p-8 rounded-lg">
+          <h3 class="text-accent font-bold text-lg mb-4">✓ Incluido</h3>
+          <p class="text-sm text-slate-700 dark:text-slate-300">
+            Brasil (con PL 2.338), México, Argentina, Bolivia, Colombia, Chile, Perú y otras naciones LatAm
+          </p>
+        </div>
+        <div class="bg-red-50 dark:bg-red-900/20 border-l-4 border-red-600 p-8 rounded-lg">
+          <h3 class="text-red-600 font-bold text-lg mb-4">✗ No Incluido</h3>
+          <p class="text-sm text-slate-700 dark:text-slate-300">
+            Asia, África, Europa, USA, Canadá. Consulta recursos específicos de tu región.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How To Use -->
+  <section class="bg-slate-50 dark:bg-slate-800 py-20 px-4">
+    <div class="container-max">
+      <h2 class="text-center mb-12">Cómo Usar Este Hub</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        {steps.map((step) => (
+          <div class="card p-6">
+            <div class="text-3xl font-bold text-primary mb-4">{step.num}</div>
+            <h3 class="font-bold mb-2">{step.title}</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-400">{step.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="py-20 px-4">
+    <div class="container-max">
+      <h2 class="text-center mb-12">Equipo</h2>
+      <p class="text-center text-slate-600 dark:text-slate-300 mb-8 max-w-2xl mx-auto">
+        Construido por 5 personas apasionadas por AI Safety en América Latina, como parte del Global South AI Safety Hackathon 2026.
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4 text-center">
+        {['Research Lead', 'Design', 'Development', 'Data & Validation', 'Project Lead'].map((role) => (
+          <div class="card p-4">
+            <div class="text-3xl mb-2">👤</div>
+            <p class="font-semibold text-sm">{role}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .badge {
+    @apply px-3 py-1 rounded-full bg-white/20 text-white text-sm font-medium;
+  }
+</style>

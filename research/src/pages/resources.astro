@@ -1,0 +1,88 @@
+---
+import Layout from '../layouts/Layout.astro';
+import resourcesData from '../data/resources.json';
+
+const resources = resourcesData.resources;
+const types = [...new Set(resources.map(r => r.type))];
+---
+
+<Layout title="Recursos">
+  <!-- Page Header -->
+  <section class="bg-gradient-to-br from-primary to-primary-dark text-white py-16 px-4">
+    <div class="container-max text-center">
+      <h1>Recursos de AI Safety</h1>
+      <p class="text-xl font-light opacity-95 mt-4">80+ herramientas, papers, y guías para construir IA segura</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="py-16 px-4">
+    <div class="container-max">
+      <!-- Filters -->
+      <div class="mb-12">
+        <h3 class="font-bold mb-4">Filtrar por Tipo:</h3>
+        <div class="flex flex-wrap gap-3">
+          <button data-filter="all" class="px-4 py-2 rounded-lg bg-primary text-white font-semibold filter-btn">
+            Todos ({resources.length})
+          </button>
+          {types.map((type) => {
+            const count = resources.filter(r => r.type === type).length;
+            return (
+              <button data-filter={type} class="px-4 py-2 rounded-lg border border-primary text-primary hover:bg-primary-light filter-btn">
+                {type} ({count})
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      <!-- Resource Grid -->
+      <div id="resource-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {resources.map((resource) => (
+          <div data-type={resource.type} class="card p-6 resource-card">
+            <div class="flex items-start justify-between mb-4">
+              <h3 class="font-bold text-lg flex-1">{resource.name}</h3>
+              <span class="text-xs font-semibold px-2 py-1 rounded bg-primary-light text-primary whitespace-nowrap ml-2">
+                {resource.type}
+              </span>
+            </div>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">{resource.description}</p>
+            <div class="space-y-2 mb-4 text-sm">
+              {resource.usage && (
+                <p><strong>Uso:</strong> {resource.usage}</p>
+              )}
+              {resource.latam_context && (
+                <p><strong>Contexto LatAm:</strong> {resource.latam_context}</p>
+              )}
+            </div>
+            <a href={resource.url} target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline text-sm">
+              Ir al recurso →
+            </a>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      const filter = (e.target as HTMLButtonElement).dataset.filter;
+
+      // Update active button
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active', 'bg-primary', 'text-white'));
+      (e.target as HTMLButtonElement).classList.add('bg-primary', 'text-white');
+
+      // Filter cards
+      document.querySelectorAll('.resource-card').forEach(card => {
+        const cardType = card.getAttribute('data-type');
+        if (filter === 'all' || cardType === filter) {
+          (card as HTMLElement).style.display = 'block';
+        } else {
+          (card as HTMLElement).style.display = 'none';
+        }
+      });
+    });
+  });
+</script>
